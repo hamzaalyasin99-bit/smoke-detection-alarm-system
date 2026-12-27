@@ -4,6 +4,13 @@ An Arduino Uno educational prototype combining two analog gas-sensor channels, a
 
 ![Assembled prototype](media/photos/assembled-prototype.webp)
 
+## Portfolio highlights
+
+- **Embedded systems:** two analog sensor inputs, deterministic alarm logic, I²C LCD and serial diagnostics.
+- **Electrical interfacing:** visual and audible indicators with documented wiring and power considerations.
+- **Verification:** all seven host-side logic cases passed, and [Arduino Uno compilation passed](https://github.com/hamzaalyasin99-bit/smoke-detection-alarm-system/actions/runs/50499308201) on the existing firmware.
+- **Documentation:** privacy-edited technical report, prototype photos and a silent demonstration. This is an educational prototype, not certified life-safety equipment.
+
 ## Operation
 
 - MQ-2 and MQ-7 analog outputs are sampled every 300 ms.
